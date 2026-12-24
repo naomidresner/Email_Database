@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/Users/naomidresner/ndresne1@glue.umd.edu/CLionProjects/ENEE150Project2/cmake-build-debug",
+  "command": "/usr/bin/cc -g -std=gnu99 -arch arm64 -fcolor-diagnostics -o CMakeFiles/ENEE150Project2.dir/emails_project.c.o -c /Users/naomidresner/ndresne1@glue.umd.edu/CLionProjects/ENEE150Project2/emails_project.c",
+  "file": "/Users/naomidresner/ndresne1@glue.umd.edu/CLionProjects/ENEE150Project2/emails_project.c",
+  "output": "/Users/naomidresner/ndresne1@glue.umd.edu/CLionProjects/ENEE150Project2/cmake-build-debug/CMakeFiles/ENEE150Project2.dir/emails_project.c.o"
+}
+]
